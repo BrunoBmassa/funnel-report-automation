@@ -1,0 +1,8 @@
+mysql-connector-python
+python-dotenv
+pandas
+openpyxl
+pillow
+holidays
+# para rodar os testes
+pytest
