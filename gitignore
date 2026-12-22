@@ -1,0 +1,23 @@
+# Credenciais
+.env
+
+# Arquivos gerados (exemplos/ é recriado pelo gerar_exemplos.py)
+exemplos/
+*.xlsx
+*.xlsm
+*.csv
+
+# Logo (marca de terceiros não vai para o git)
+assets/*
+!assets/.gitkeep
+
+# Build
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
