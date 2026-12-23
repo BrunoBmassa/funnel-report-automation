@@ -2,6 +2,13 @@
 
 > **EN:** Python automation that builds the daily collection-funnel report straight from the database (MySQL), updates the day's spreadsheet and cross-checks daily production — with a desktop app, real-time log and tests.
 
+![App rodando no modo demonstração: localiza a Produção Diária, aplica as regras de validação e mostra cada correção no log.](docs/app.png)
+<sub>App rodando no modo demonstração: localiza a Produção Diária, aplica as regras de validação e mostra cada correção no log.</sub>
+
+![Planilha do funil atualizada pelo app (dados fictícios).](docs/planilha.png)
+<sub>Planilha do funil atualizada pelo app (dados fictícios).</sub>
+
+
 Automação em Python que monta o relatório diário de funil de cobrança direto do banco de dados, atualiza a planilha do dia e cruza a Produção Diária. Tudo roda em uma execução, com log em tempo real e escolha da rotina.
 
 > Versão anonimizada para portfólio. Cliente, escritório, gestores, servidores e caminhos de rede foram trocados por exemplos fictícios.
